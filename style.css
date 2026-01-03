@@ -1,0 +1,102 @@
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/* h3{
+    color :purple
+} */
+h1,h3{
+    color:#b92b27;
+}
+
+h3{
+    background-color:antiquewhite !important;
+}
+#login{
+    background-color:white;
+}
+#signup{
+    background-color:#b92b27;
+    color:white;
+}
+.upvote{
+    background-color:green;
+    color: aliceblue;
+}
+/* decedents selector */
+.post a{
+    color:purple;
+    background-color:yellow;
+}
+nav ul li a {
+    color: hotpink
+}
+p+h3{
+    text-decoration:underline;
+}
+.upvote + button{
+    background-color:cornflowerblue;
+    color:darkblue;
+}
+div>input{
+    background-color:darksalmon;
+}
+input[type="text"]{
+    color: red;
+}
+input[type="password"]{
+    color:green;
+}
+input[type]{
+    background-color:ghostwhite ;
+}
+ 
+/* #myId p{
+    color: green;
+} */
+/* or  */
+div[id="myId"] p{
+    color : green;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+}
+h3:hover{
+    text-decoration: overline; 
+}
+
+button:active{
+    background-color: pink;
+    color: black;
+}
+p:active{
+     font-weight: bold;
+     color:green;
+}
+input[type="radio"]:checked + label{
+    color :red;
+    font-weight: bold;
+}
+div:nth-of-type(2n){
+    background-color: lightgrey;
+}
+
+h1::first-letter{
+    color:green;
+}
+
+p::first-line{
+    color: blue;
+}
+
+p::selection{
+    background-color: rgb(179, 208, 47) ;
+}
+
+h3{
+    background-color: yellow;
+}
+h3{
+    background-color:blue;
+}
